@@ -1,1 +1,1 @@
-interface-platform-community-sdk
+接口平台是一个解决移动互联网APP通信的全局技术解决方案框架

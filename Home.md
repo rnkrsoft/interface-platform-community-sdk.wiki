@@ -1,4 +1,15 @@
+[![Maven central](https://maven-badges.herokuapp.com/maven-central/com.rnkrsoft.platform/interface-platform-standalone/badge.svg)](http://search.maven.org/#search|ga|1|g%3A%22com.rnkrsoft.platform%22%20AND%20a%3A%22interface-platform-standalone%22)
+
+```xml
+<dependency>
+    <groupId>com.rnkrsoft.platform</groupId>
+    <artifactId>interface-platform-standalone</artifactId>
+    <version>最新版本号</version>
+</dependency>
+```
+
 ## 快速入门
+
 * [快速入门](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Getting-Started.md)
 * [API 手册](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Api-Reference.md)
 

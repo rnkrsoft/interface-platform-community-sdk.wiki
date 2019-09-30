@@ -1,1 +1,1 @@
-接口平台是一个解决移动互联网APP通信的全局技术解决方案框架
+接口平台是一个解决移动互联网APP通信的全局技术解决方案框架,最新版本[![Maven central](https://maven-badges.herokuapp.com/maven-central/com.rnkrsoft.platform/interface-platform-standalone/badge.svg)](http://search.maven.org/#search|ga|1|g%3A%22com.rnkrsoft.platform%22%20AND%20a%3A%22interface-platform-standalone%22)

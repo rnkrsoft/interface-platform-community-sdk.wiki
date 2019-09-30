@@ -24,10 +24,6 @@
    1. 请求后直接返回，并不应答
    2. 处理完成后进行应答
 
-## 幂等性
-
-1. 在通信过程中同一个标识的请求可进行多次请求，保证有相同的结果返回
-
 ## 起源
 - [起源](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Source)
 

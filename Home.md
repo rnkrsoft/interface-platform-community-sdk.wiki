@@ -6,12 +6,11 @@
 * [1.0.x版本 用户指南](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/User-Guide.md)
 
 ## 关联项目
-https://github.com/rnkrsoft/interface-platform-community-sdk
-https://github.com/rnkrsoft/interface-platform-protocol
-https://github.com/rnkrsoft/interface-platform-compiler
-https://github.com/rnkrsoft/interface-platform-client4j-sdk
-https://github.com/rnkrsoft/interface-platform-client4ios-sdk
-
+* https://github.com/rnkrsoft/interface-platform-protocol
+* https://github.com/rnkrsoft/interface-platform-community-sdk
+* https://github.com/rnkrsoft/interface-platform-compiler
+* https://github.com/rnkrsoft/interface-platform-client4j-sdk
+* https://github.com/rnkrsoft/interface-platform-client4ios-sdk
 
 ## 联系
 * [FAQ](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/FAQ.md)

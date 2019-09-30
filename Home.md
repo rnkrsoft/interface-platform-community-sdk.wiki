@@ -29,16 +29,16 @@
 1. 在通信过程中同一个标识的请求可进行多次请求，保证有相同的结果返回
 
 ## 起源
-- [起源](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Source.md)
+- [起源](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Source)
 
 ## 设计
 
-- [设计](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Design.md)
+- [设计](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Design)
 
 ## 快速入门
 
-- [快速入门](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Getting-Started.md)
-- [API 手册](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Api-Reference.md)
+- [快速入门](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Getting-Started)
+- [API 手册](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Api-Reference)
 
 ## 用户指南
 - [1.0.x版本 用户指南](User-Guide.md)
@@ -56,4 +56,4 @@
 - [Open a pull request](https://github.com/rnkrsoft/interface-platform-community-sdk/compare)
 
 ## 变更日志
-* [Change Log](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/CHANGELOG.md)
+* [Change Log](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/CHANGELOG)

@@ -473,7 +473,7 @@ HelloWorldResponse(super=AbstractResponse(rspCode=0000, rspDesc=成功), result=
 
 ## Android客户端
 
-安卓客户端与Java客户端用法一致，客户端自动根据运行环境选择是Java环境还是安卓环境。详细参考[客户端使用](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Client4j.md)。
+安卓客户端与Java客户端用法一致，客户端自动根据运行环境选择是Java环境还是安卓环境。详细参考[客户端使用](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Client4j)。
 
 ## iOS客户端
 

@@ -173,7 +173,7 @@ http://localhost:8090/api地址，这个地址是接口平台暴露服务的地�
 
    
 
-由于通信格式使用基于HTTP+JSON，所以可以像以往开发接口那样自己编写解析。但是我们提供了接口平台配套的客户端项目interface-platform-client4j-sdk和interface-platform-client4ios-sdk。使得我们无需进行任何通信底层的开发工作。详细移步[客户端使用](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Client4j.md)，可以详细学习客户端的使用。
+由于通信格式使用基于HTTP+JSON，所以可以像以往开发接口那样自己编写解析。但是我们提供了接口平台配套的客户端项目interface-platform-client4j-sdk和interface-platform-client4ios-sdk。使得我们无需进行任何通信底层的开发工作。详细移步[客户端使用](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Client4j)，可以详细学习客户端的使用。
 
 #### 3.使用客户端单元测试进行验证
 
@@ -469,7 +469,7 @@ HelloWorldResponse(super=AbstractResponse(rspCode=0000, rspDesc=成功), result=
 
 ## Java客户端
 
-提供同步调用远端接口和异步调用远端接口两种方式。此处的同步、移步与第一节介绍的同步、异步并不是一回事。这里的同步是指客户端调用内部服务器接口时必须等待服务器执行完成，才能继续进行其他操作，可理解为串行执行。而异步执行是指将请求放入一个线程池执行，执行结果由多线程设计模式中的future设计模式获取执行结果。可以同时发起多个接口的调用，而结果的处理采用回调方式进行处理，整个过程将调用转换为业务数据组装线程和一个以上的工作线程执行业务接口调用。同时支持与Spring的集成，可以对远端接口调用转换为接口声明的Spring Service调用，优点类似Dubbo的开发方式。详细参考[客户端使用](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Client4j.md)中的Spring集成用法章节。
+提供同步调用远端接口和异步调用远端接口两种方式。此处的同步、移步与第一节介绍的同步、异步并不是一回事。这里的同步是指客户端调用内部服务器接口时必须等待服务器执行完成，才能继续进行其他操作，可理解为串行执行。而异步执行是指将请求放入一个线程池执行，执行结果由多线程设计模式中的future设计模式获取执行结果。可以同时发起多个接口的调用，而结果的处理采用回调方式进行处理，整个过程将调用转换为业务数据组装线程和一个以上的工作线程执行业务接口调用。同时支持与Spring的集成，可以对远端接口调用转换为接口声明的Spring Service调用，优点类似Dubbo的开发方式。详细参考[客户端使用](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Client4j)中的Spring集成用法章节。
 
 ## Android客户端
 
@@ -583,4 +583,4 @@ ServiceFactory serviceFactory = ServiceFactory.getInstance();
 
 a这行代码用于声明，当前客户端要连接的远程配置中心信息。
 
-b行和c行用于声明在远程配置中信息获取失败的情况下，启用通道配置。具体的可以移步[客户端使用](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Client4j.md)，有更详细的介绍。
+b行和c行用于声明在远程配置中信息获取失败的情况下，启用通道配置。具体的可以移步[客户端使用](https://github.com/rnkrsoft/interface-platform-community-sdk/wiki/Client4j)，有更详细的介绍。
